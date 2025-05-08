@@ -8,7 +8,7 @@ Este diagrama muestra los actores y los casos de uso del sistema de reservas de 
 
 ## Diagrama de Actividades
 
-![Diagrama de Actividades](https://github.com/MaryLup123/reserva-aulas-4090225591/blob/main/img/Diagrams/diagrama-actividad.png)
+![Diagrama de Actividades](https://github.com/MaryLup123/reserva-aulas-4090225591/blob/main/img/Diagramas/diagrama-actividad.png)
 
 Este diagrama muestra el flujo de actividades en el sistema para realizar una reserva de aula. Las actividades incluyen la **consulta de disponibilidad**, el **registro de la reserva**, y la **confirmación o cancelación**. El diagrama refleja la toma de decisiones en cada paso, como si la reserva debe ser aprobada o rechazada.
 
