@@ -2,7 +2,7 @@
 
 ## Diagrama de Casos de Uso
 
-![Diagrama de Casos de Uso](https://github.com/MaryLup123/reserva-aulas-4090225591/blob/main/img/Diagrams/diagrama-caso-uso.png)
+![Diagrama de Casos de Uso](https://github.com/MaryLup123/reserva-aulas-4090225591/blob/main/img/Diagramas/diagrama-caso-uso.png)
 
 Este diagrama muestra los actores y los casos de uso del sistema de reservas de aulas. Los actores incluyen al **Alumno** y al **Administrador**. Los casos de uso incluyen **Registrar en el sistema**, **Consultar disponibilidad de aulas**, **Gestionar reservas** y **Cancelar reservas**. El diagrama ilustra cómo los usuarios interactúan con el sistema para realizar las reservas de manera eficiente.
 
