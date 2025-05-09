@@ -14,6 +14,6 @@ Este diagrama muestra el flujo de actividades en el sistema para realizar una re
 
 ## Diagrama Entidad-Relación (ERD)
 
-![Diagrama ERD](https://github.com/MaryLup123/reserva-aulas-4090225591/blob/main/img/Diagrams/ER.png)
+![Diagrama ERD](https://github.com/MaryLup123/reserva-aulas-4090225591/blob/main/img/Diagramas/ER.png)
 
 Este modelo cubre las necesidades básicas para gestionar las reservas de aulas de manera eficiente y organizada, permitiendo que los Alumnos interactúen directamente con el sistema mientras que los Administradores mantienen el control sobre la gestión y disponibilidad de las aulas.
